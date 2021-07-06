@@ -36,3 +36,6 @@ Local storage only works when someone allows cookies or has their cookies on. Th
 ## Conclusion
 Local storage is easy, fun and useful, but without cookies on you can forget all the local storage support. It's important to always have a backup, like a database.
 
+### Sources:
+https://www.smashingmagazine.com/2010/10/local-storage-and-how-to-use-it/
+https://michalzalecki.com/why-using-localStorage-directly-is-a-bad-idea/
