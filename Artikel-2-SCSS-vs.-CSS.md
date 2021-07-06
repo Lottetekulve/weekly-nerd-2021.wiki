@@ -17,6 +17,7 @@ CSS is a coding language to style your website, apps and games. CSS stands for C
 
 ## What is SCSS
 SCSS stands for Sassy Cascading Style Sheets or Sassy CSS. It is a superset of the CSS language that adds additional functionality to CSS and gives web developers more flexibility and power when creating web designs. It uses the same syntax as CSS requiring brackets and semicolons to designate blocks and line endings. Another language with features similar to SCSS, called SASS, uses white space to designate blocks and line endings, similar to the Python programming language. Most browsers aren’t able to understand SCSS or SASS and must be compiled into CSS before you can use them in a browser. The extension used for an SCSS style sheet is .scss.
+![](https://github.com/Lottetekulve/weekly-nerd-2021/blob/master/docs/img/Screenshot%202021-07-06%20at%2013.40.32.png)
  
 ### Pro's
 - SCSS is a preprocessor which lets you use features that aren’t a part of the wider CSS standard yet, and provides better workflows for maintaining your stylesheets,
@@ -29,6 +30,7 @@ SCSS stands for Sassy Cascading Style Sheets or Sassy CSS. It is a superset of t
 
 ## SCSS vs. CSS
 I think that CSS is easier for beginners, especially when you're making a simple website under 4 different pages. You can often use a lot of the css code from one html for another, so you can just link the same css file. But if this is not the case you can create multiple css files, for example one for each page. But when you're website get's really complicated with a lot of different styling for different pages and a lot of code it's wise to use SCCS. With CSS you will be repeating yourself and everything will get really complex and unclear because of the may lines. With SCCS you can nest your code, the same with html. Body in the HTML tag, Main and footer in the body tag etc. This will make the code a lot more clear, making it easier to find specific code in your file and change it.
+![](https://github.com/Lottetekulve/weekly-nerd-2021/blob/master/docs/img/Screenshot%202021-07-06%20at%2013.30.42.png).
 
 ### Sources: 
 https://blog.udemy.com/scss-vs-css/
