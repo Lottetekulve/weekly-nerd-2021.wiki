@@ -9,7 +9,7 @@ After the delivery of a product, the involvement of the designers in the website
 ## When to use Headless-CMS?
 The answer to this question is quite simple: It depends on your requirements. There are use cases where one CMS is superior to the other and vice versa. To help you decide you can look at the benefits:
 ![](https://github.com/Lottetekulve/weekly-nerd-2021/blob/master/docs/img/Screenshot%202021-07-06%20at%2015.28.47.png)
-For me, headless-CMS is the way to go when the client wants to be able to change the content at any moment. Because of headless-CMS they can easily change the content in the CMS without having to go though lines of code. Most client don't understand code and because of that, there's a risk of them destroy for example a function of the website when they go through the code to change the content. It's just a lot saver with headless CMS.
+For me, headless-CMS is the way to go when the client wants to be able to change the content at any moment. Because of headless-CMS they can easily change the content in the CMS without having to go though any lines of code. Most clients don't understand code and because of that, there's a risk of them destroying for example a function of the website when they go through the code to change the content. It's just a lot saver with headless CMS. 
 
 
 ### Sources:
