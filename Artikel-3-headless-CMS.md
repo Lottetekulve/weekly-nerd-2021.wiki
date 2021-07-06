@@ -8,7 +8,7 @@ After the delivery of a product, the involvement of the designers in the website
 
 ## When to use Headless-CMS?
 The answer to this question is quite simple: It depends on your requirements. There are use cases where one CMS outstands the other and vice versa. To help you decide you can look at the benefits:
-
+![](https://github.com/Lottetekulve/weekly-nerd-2021/blob/master/docs/img/Screenshot%202021-07-06%20at%2015.28.47.png)
 
 
 ### Sources:
